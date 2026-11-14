@@ -1,5 +1,28 @@
 # NUMBER1SHOT 효과음 라이브러리 v1 (2026-11-14)
 
+## core/ — 확정 기본 세트 (2026-11-14 사용자 선정)
+타구음은 golf/ 7개 전부 사용.
+
+| 파일 | 용도 | 원본 | 길이(초) |
+|---|---|---|---|
+| core/transition.wav | 전환(장면·챕터) | ui/whoosh_5.wav | 0.13 |
+| core/card_in.wav | 카드 진입 | ui/swipe_3.wav | 0.6 |
+| core/card_place.wav | 카드 놓기 | ui/swipe_6.wav | 0.25 |
+| core/pop.wav | 숫자·라벨 등장 | ui/pop_2.wav | 0.1 |
+| core/pop_light.wav | 가벼운 강조 | ui/pop_6.wav | 0.21 |
+| core/click.wav | 체크·선택 | ui/click_2.wav | 0.01 |
+| core/toggle.wav | 켜기·끄기 | ui/click_5.wav | 0.12 |
+| core/tick.wav | 카운트업(반복) | ui/tick_2.wav | 0.02 |
+| core/roll.wav | 숫자 굴러가기 | ui/tick_5.wav | 1.0 |
+| core/good.wav | 정답·좋은 소식 | ui/ding_3.wav | 0.32 |
+| core/wrong.wav | 오답·흔한 실수 | ui/buzzer_4.wav | 0.1 |
+| core/question.wav | 질문 던질 때 | ui/question_2.wav | 0.33 |
+| core/impact_soft.wav | 강조(무겁게) | ui/impact_5.wav | 0.47 |
+| core/impact.wav | 큰 숫자·반전 | ui/impact_2.wav | 0.35 |
+| core/gavel.wav | 규칙·판정 | ui/gavel_1.wav | 0.22 |
+| core/graph_up.wav | 그래프 상승 | ui/graphup_3.wav | 0.21 |
+| core/graph_down.wav | 그래프 하락 | ui/graphdown_3.wav | 0.21 |
+
 ## golf/ — 타구음 7개 (사용자 제공)
 | 파일 | 길이(초) | 타격 시점(ms) |
 |---|---|---|
